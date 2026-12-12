@@ -10,8 +10,8 @@
 			"plugin"
 		],
 		"InternalName": "DoteAbase",
-		"AssemblyVersion": "1.17.1.0",
-		"TestingAssemblyVersion": "1.17.1.0",
+		"AssemblyVersion": "1.17.2.0",
+		"TestingAssemblyVersion": "1.17.2.0",
 		"RepoUrl": "https://github.com/TenaciousDaveBlack/Dote-a-base",
 		"DalamudApiLevel": 15,
 		"IsHide": "False",
